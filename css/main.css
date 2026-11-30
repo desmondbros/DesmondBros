@@ -687,6 +687,13 @@ img#subhero-1 {
     overflow: hidden;
 }
 
+.block-photo.WH-poster {
+    height: auto;
+    min-height: 200px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0); /* this adds the "card" effect */ 
+    overflow: visible;
+}
+
 .bg-gradient {
     position: absolute;
     bottom: 0;
@@ -892,6 +899,12 @@ a.logoGridlogo:hover {
     width: 90%;
     margin: 0 auto;
 }
+
+.film-row.WH-poster {
+    align-items: center;
+    overflow: visible;
+}
+
 
 .film-item {
     flex: 100%;
